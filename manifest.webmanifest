@@ -1,0 +1,19 @@
+{
+  "name": "Weile – Ruhe und Meditation",
+  "short_name": "Weile",
+  "description": "Eine ruhige Uhr, eine Pause und ein Meditationstimer. Ohne Konto, auch offline.",
+  "lang": "de",
+  "dir": "ltr",
+  "id": "/weile/",
+  "scope": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f3ec",
+  "theme_color": "#f5f3ec",
+  "categories": ["lifestyle", "utilities"],
+  "icons": [
+    { "src": "./icons/app-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/app-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
